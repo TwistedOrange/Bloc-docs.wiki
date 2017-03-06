@@ -1,2 +1,3 @@
-[twitter](https://twitter.com/deborahs)
+[@deborahs](https://twitter.com/deborahs)
+
 [equipo](https://equipocycling.com)
